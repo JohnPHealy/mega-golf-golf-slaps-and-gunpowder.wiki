@@ -1,1 +1,1 @@
-need to write
+This is the entrance to the town itself, there are fewer obstacles in the level itself but there are more potholes to fall into and a way to fall off the map easily at the start. We did want to originally include building around the side of the levels but they obscured the camera in awkward ways so we went with fences. The fences were also originally higher but they also got in the way so that had to change.
